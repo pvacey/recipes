@@ -3,7 +3,7 @@ from my mom
 
 ## ingredients
 - 1/2 cup margarine
-- 1 1/2 cups graham cracker crumbs
+- 2 cups graham cracker crumbs
 - 1 (14 oz) can Eagle Brand sweetened condensed milk
 - 1 cup chocolate chips
 - 1 1/3 cups flaked coconut
