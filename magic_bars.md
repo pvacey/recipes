@@ -1,5 +1,5 @@
 # magic bars
-from my mom
+from Kate's mom
 
 ## ingredients
 - 1/2 cup butter
